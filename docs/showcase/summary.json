@@ -1,13 +1,13 @@
 {
   "artifacts": {
-    "evidence_html": "/Users/jasonlovell/Downloads/AgentGate Planning/files/agentgate/docs/showcase/evidence.html",
-    "evidence_html_light": "/Users/jasonlovell/Downloads/AgentGate Planning/files/agentgate/docs/showcase/evidence-light.html",
-    "evidence_json": "/Users/jasonlovell/Downloads/AgentGate Planning/files/agentgate/docs/showcase/evidence.json",
-    "evidence_pdf": "/Users/jasonlovell/Downloads/AgentGate Planning/files/agentgate/docs/showcase/evidence.pdf",
-    "evidence_pdf_light": "/Users/jasonlovell/Downloads/AgentGate Planning/files/agentgate/docs/showcase/evidence-light.pdf",
-    "metrics": "/Users/jasonlovell/Downloads/AgentGate Planning/files/agentgate/docs/showcase/metrics.prom",
-    "showcase_log": "/Users/jasonlovell/Downloads/AgentGate Planning/files/agentgate/docs/showcase/showcase.log",
-    "summary": "/Users/jasonlovell/Downloads/AgentGate Planning/files/agentgate/docs/showcase/summary.json"
+    "evidence_html": "docs/showcase/evidence.html",
+    "evidence_html_light": "docs/showcase/evidence-light.html",
+    "evidence_json": "docs/showcase/evidence.json",
+    "evidence_pdf": "docs/showcase/evidence.pdf",
+    "evidence_pdf_light": "docs/showcase/evidence-light.pdf",
+    "metrics": "docs/showcase/metrics.prom",
+    "showcase_log": "docs/showcase/showcase.log",
+    "summary": "docs/showcase/summary.json"
   },
   "base_url": "http://127.0.0.1:18082",
   "health": {
